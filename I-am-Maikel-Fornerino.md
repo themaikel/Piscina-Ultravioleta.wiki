@@ -17,3 +17,6 @@ Respuesta: lo mas difícil en todo este tiempo de proyectos y actividades, podr�
 ¿Cuál ha sido el impacto al terminar este primer semestre con el retorno a clases?
 
 Respuesta: el impacto que tuve al terminar este semestre podría ser, la temática de los proyectos, ya que es interesante como unos papeles finos pueden soportar mas de 4 personas, y también poder crear nuestro propios planos y estructuras.
+
+
+![](https://imageproxy.ifunny.co/crop:x-20,resize:640x,quality:90x75/images/067599be0248a18c1799d65227b46eebefa6b5fa3e663b10f691846d25d6c92d_1.jpg)
